@@ -1,0 +1,6 @@
+# Compiled binary / object files
+bank.exe
+bank
+*.o
+*.obj
+*.exe
